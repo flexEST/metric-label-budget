@@ -1,0 +1,11 @@
+# HELP http_requests_total Requests handled by the inventory API.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/v1/orders",status="200"} 521
+http_requests_total{method="POST",route="/v1/orders",status="201"} 63
+http_requests_total{method="GET",route="/v1/orders/1234",status="200"} 1
+http_requests_total{method="GET",route="/v1/orders/1235",status="200"} 1
+http_requests_total{method="GET",route="/v1/orders/1236",status="200"} 1
+http_requests_total{method="GET",route="/v1/orders/8888",status="404"} 1
+# TYPE db_pool_connections gauge
+db_pool_connections{pool="orders",state="idle"} 4
+db_pool_connections{pool="orders",state="busy"} 3

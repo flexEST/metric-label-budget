@@ -1,0 +1,10 @@
+{
+  "metrics": {
+    "http_requests_total": {
+      "max_series": 5,
+      "max_new_series": 1,
+      "max_label_values": {"route": 2}
+    },
+    "db_pool_connections": {"max_series": 2, "max_new_series": 0}
+  }
+}
